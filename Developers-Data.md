@@ -11,3 +11,10 @@
 |4|PlayerAttack|Sent when the Player Attacks a None Player Entity|`int ObjectID`|
 |5|PlayerChatMessage|Exits for Testing Purposes to Send Messages from TestClients to the Servers Console|`String message`|
 |6|HeartBeat|Sent from the Client to the Server for the Case of the Player being in the Inventory for longer times so that the Connection doesnt Time out||
+
+## S2C
+
+|PacketID|Packet Name|Description|BuildUp|
+|:------:|:---------:|:---------:|:-----:|
+|0|PlayerKick|Sent when The Host Server wants the Player disconnected, the Server will ignore Packets from that User for the Next 10 Minutes unless Revoked by a Human|`String reason default "Kicked by the Host"`|
+|1|PlayerMovement|Sends a Players Velocity(Vec3) and Rotation(Quaternion) to the Other Clients|`byte playerID, float velX, float velY, float velZ, float rotX, float rotY, float rotZ, float rotW`|
