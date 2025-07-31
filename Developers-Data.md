@@ -18,3 +18,4 @@
 |:------:|:---------:|:---------:|:-----:|
 |0|PlayerKick|Sent when The Host Server wants the Player disconnected, the Server will ignore Packets from that User for the Next 10 Minutes unless Revoked by a Human|`String reason default "Kicked by the Host"`|
 |1|PlayerMovement|Sends a Players Velocity(Vec3) and Rotation(Quaternion) to the Other Clients|`byte playerID, float velX, float velY, float velZ, float rotX, float rotY, float rotZ, float rotW`|
+|2|ServerShutdown|Sent when the Server Shutsdown|`byte reason(0 = exit,1 = error)`|
