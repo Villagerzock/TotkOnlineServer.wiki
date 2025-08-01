@@ -1,5 +1,14 @@
 # Packet Design
 
+## Packet Build-up
+|Type|BuildUpInBytes|
+|:--:|:------------:|
+|byte|just a byte|
+|int|4x byte|
+|String|int length, character byte array|
+
+A Packet always consists of atleast one byte to specify the packet identification and after that the bytes for the packets data.
+
 ## C2S
 
 |PacketID|Packet Name|Description|BuildUp|
