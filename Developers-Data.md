@@ -17,7 +17,7 @@
 |PacketID|Packet Name|Description|BuildUp|
 |:------:|:---------:|:---------:|:-----:|
 |0|PlayerKick|Sent when The Host Server wants the Player disconnected, the Server will ignore Packets from that User for the Next 10 Minutes unless Revoked by a Human|`String reason default "Kicked by the Host"`|
-|1|PlayerMovement|Sends a Players Velocity(Vec3) and Rotation(Quaternion) to the Other Clients|`byte playerID(-1 if receiver should get Teleported, current Players ID if its an Anti Cheat update), float velX, float velY, float velZ, float rotX, float rotY, float rotZ, float rotW`|
+|1|PlayerMovement|Sends a Players Velocity(Vec3) and Rotation(Quaternion) to the Other Clients|`byte playerID(-1 if receiver should get Teleported, receivers ID if its an Anti Cheat update), float velX, float velY, float velZ, float rotX, float rotY, float rotZ, float rotW`|
 |2|ServerShutdown|Sent when the Server Shutsdown|`byte reason(0 = exit,1 = error)`|
 |3|HealthUpdated|Sent when the Players health points Changed|`int newHealth`|
 |4|MaxHealthUpdated|Sent when the Players Max health points Changed|`int newMaxHealth`|
