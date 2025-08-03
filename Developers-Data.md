@@ -31,5 +31,5 @@ A Packet always consists of atleast one byte to specify the packet identificatio
 |3|HealthUpdated|Sent when the Players health points Changed|`int newHealth`|
 |4|MaxHealthUpdated|Sent when the Players Max health points Changed|`int newMaxHealth`|
 |5|UpdateInventory|Adds an Item to a Stash|`byte stash, int id, int amount(only sent if item is stackable,if -1 it means you have infinite, can be used for gamemodes like hidenseek)`|
-|6|UpdateStashSlots|Only works for Upgradable Stashes, adds more slots to a stash|byte stash, byte slot_amount|
+|6|UpdateStashSlots|Only works for Upgradable Stashes, adds more slots to a stash|`byte stash, byte slot_amount`|
 |7|PlayerKick|Sent when The Host Server wants the Player disconnected, the Server will ignore Packets from that User for the Next 10 Minutes unless Revoked by a Human|`String reason default "Kicked by the Host"`|
